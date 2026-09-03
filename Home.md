@@ -1,29 +1,27 @@
 # create-lumen Wiki
 
-Bienvenido/a a la wiki de **create-lumen**.
+> **🌐 Language / Idioma:** [English](#) | [Español](./Home-es)
 
-`create-lumen` es un CLI para generar proyectos React + Vite listos para producción, con enfoque en velocidad de arranque, estructura clara y opciones de arquitectura.
+---
 
-## Contenido
+## Welcome
 
-- [Empezando](./Empezando)
-- [Instalación](./Instalación)
-- [Uso](./Uso)
-- [Contribuir](./Contribuir)
+**create-lumen** is a CLI scaffolder that generates production-ready React Vite projects, focused on a clean start with flexible architecture choices.
+
+### Pages
+
+- [Getting Started](./Getting-Started)
+- [Installation](./Installation)
+- [Usage](./Usage)
 - [FAQ](./FAQ)
+- [Contributing](./Contributing)
 
-## Qué es este proyecto
+### Repository
 
-Este repositorio contiene el **scaffolder** (la herramienta CLI), no una aplicación generada.
+This repository contains the **scaffolder CLI**, not the generated app.
 
-Características principales:
+---
 
-- Elección de arquitectura (feature-based o component-based)
-- Soporte para JavaScript y TypeScript
-- Integración opcional de router, estado, testing y utilidades comunes
+## ¿Prefieres español?
 
-## Enlaces útiles
-
-- Repositorio: `Its-JrDev/create-lumen`
-- Wiki: <https://github.com/Its-JrDev/create-lumen/wiki>
-- README del proyecto: `README.md`
+Puedes leer esta wiki en español desde la [página principal en español](./Home-es). Todos los enlaces están disponibles con el sufijo `-es`.
