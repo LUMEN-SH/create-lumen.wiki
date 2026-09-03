@@ -26,3 +26,7 @@ npm run dev
 ```bash
 npm create lumen mi-app
 ```
+
+---
+
+⬅️ [Inicio](./Home-es) · **Empezando** · [Instalación](./Installation-es) ➡️

@@ -25,3 +25,7 @@ Node.js 18.
 ### Where do team-specific commands go?
 
 In this wiki, replacing the `TODO` placeholders with confirmed internal steps.
+
+---
+
+⬅️ [Feedback](./Feedback) · **FAQ** · [Contributing](./Contributing) ➡️

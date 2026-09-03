@@ -30,3 +30,7 @@ npm run dev
 ```bash
 # TODO: add confirmed advanced examples (supported flags, recommended option combos, team presets).
 ```
+
+---
+
+⬅️ [Installation](./Installation) · **Usage** · [Branches](./Branches) ➡️

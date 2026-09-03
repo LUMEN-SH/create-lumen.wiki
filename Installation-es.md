@@ -29,3 +29,7 @@ Este repositorio es la herramienta generadora. La app se crea en la carpeta dest
 ```bash
 # TODO: agregar comandos de configuración internos del equipo (si aplica)
 ```
+
+---
+
+⬅️ [Empezando](./Getting-Started-es) · **Instalación** · [Uso](./Usage-es) ➡️

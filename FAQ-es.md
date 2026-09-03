@@ -25,3 +25,7 @@ Node.js 18.
 ### ¿Dónde van los comandos internos del equipo?
 
 En esta wiki, reemplazando los placeholders `TODO` con pasos internos confirmados.
+
+---
+
+⬅️ [Feedback](./Feedback-es) · **FAQ** · [Contribuir](./Contributing-es) ➡️

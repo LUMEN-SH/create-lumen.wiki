@@ -29,3 +29,7 @@ This repository is the scaffolder tool. The generated app is created in the targ
 ```bash
 # TODO: add team-specific setup commands (if needed)
 ```
+
+---
+
+⬅️ [Getting Started](./Getting-Started) · **Installation** · [Usage](./Usage) ➡️

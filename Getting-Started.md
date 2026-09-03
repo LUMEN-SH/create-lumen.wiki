@@ -26,3 +26,7 @@ npm run dev
 ```bash
 npm create lumen my-app
 ```
+
+---
+
+⬅️ [Home](./Home) · **Getting Started** · [Installation](./Installation) ➡️
