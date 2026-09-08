@@ -6,7 +6,7 @@ This page helps you run **create-lumen** for the first time.
 
 ### Requirements
 
-- Node.js 18
+- Node.js 18+
 - npm (or another compatible package manager)
 
 ### Quick flow
