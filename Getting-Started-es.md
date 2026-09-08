@@ -24,7 +24,7 @@ npm run dev
 ### Configuración rápida (sin prompts)
 
 ```bash
-npm create lumen mi-app
+npm create lumen mi-app -- --y
 ```
 
 ---
