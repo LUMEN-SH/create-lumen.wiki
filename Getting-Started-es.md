@@ -6,7 +6,7 @@ Esta guía te ayuda a usar **create-lumen** por primera vez.
 
 ### Requisitos
 
-- Node.js 18
+- Node.js 18+
 - npm (u otro gestor de paquetes compatible)
 
 ### Flujo rápido
