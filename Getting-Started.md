@@ -24,7 +24,7 @@ npm run dev
 ### Quick setup (no prompts)
 
 ```bash
-npm create lumen my-app
+npm create lumen my-app -- --y
 ```
 
 ---
